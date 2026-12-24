@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Placeholder for a project photograph">
+ <rect width="1200" height="675" fill="#101f3d"/>
+ <path d="M0 85H1200M0 170H1200M0 255H1200M0 340H1200M0 425H1200M0 510H1200M0 595H1200M100 0V675M200 0V675M300 0V675M400 0V675M500 0V675M600 0V675M700 0V675M800 0V675M900 0V675M1000 0V675M1100 0V675" stroke="#274063" opacity=".38"/>
+ <rect x="374" y="176" width="452" height="318" rx="22" fill="#172d52" stroke="#40669d" stroke-width="2"/>
+ <path d="M520 320h160m-160 60h160" stroke="#7facf1" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+ <circle cx="546" cy="274" r="25" fill="none" stroke="#7facf1" stroke-width="8"/>
+ <path d="M490 432l79-69 49 40 54-53 47 82" fill="none" stroke="#7facf1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="600" y="550" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="3" font-weight="700" fill="#b6cdef">ADD YOUR PROJECT PHOTO</text>
+ </svg>
