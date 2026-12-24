@@ -1,181 +1,156 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#081426">
-  <meta name="description" content="Daood Mughal's personal portfolio. Projects in engineering, electronics, software, and design. Coming soon.">
-  <title>Daood Mughal — Portfolio Coming Soon</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --background: #081426;
-      --surface: #0e213a;
-      --text: #edf4ff;
-      --muted: #adbed4;
-      --line: rgba(166, 199, 239, .18);
-      --blue: #8bbefc;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      min-height: 100svh;
-      display: flex;
-      flex-direction: column;
-      background:
-        radial-gradient(ellipse 70% 60% at 88% 18%, rgba(34, 87, 145, .22), transparent 70%),
-        linear-gradient(180deg, #0a192e 0%, var(--background) 100%);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-      line-height: 1.6;
-    }
-
-    a { color: inherit; }
-    a:focus-visible { outline: 2px solid var(--blue); outline-offset: 5px; }
-
-    .shell { width: min(1080px, calc(100% - 48px)); margin: 0 auto; }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      padding: 34px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .brand { font-size: 15px; font-weight: 650; letter-spacing: .03em; }
-    .header-note { color: var(--muted); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
-
-    main {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      padding: 90px 0 110px;
-    }
-
-    .content { max-width: 760px; }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 11px;
-      color: var(--blue);
-      font-size: 12px;
-      font-weight: 650;
-      text-transform: uppercase;
-      letter-spacing: .16em;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--blue);
-      box-shadow: 0 0 0 5px rgba(139,190,252,.1);
-    }
-
-    h1 {
-      font-size: clamp(42px, 7vw, 82px);
-      font-weight: 650;
-      line-height: 1.08;
-      letter-spacing: -.052em;
-      margin: 27px 0 26px;
-      max-width: 850px;
-    }
-
-    h1 span { color: var(--blue); }
-
-    .intro {
-      color: var(--muted);
-      font-size: clamp(16px, 2vw, 19px);
-      line-height: 1.8;
-      max-width: 620px;
-      margin: 0;
-    }
-
-    .details {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-top: 42px;
-    }
-
-    .social {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 21px;
-      border: 1px solid rgba(139,190,252,.42);
-      border-radius: 9px;
-      text-decoration: none;
-      background: rgba(71,126,197,.13);
-      color: var(--text);
-      font-weight: 600;
-      font-size: 14px;
-      transition: background .15s ease, border-color .15s ease;
-    }
-
-    .social:hover { background: rgba(71,126,197,.26); border-color: var(--blue); }
-    .detail-note { color: var(--muted); font-size: 13px; }
-
-    footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding: 26px 0 34px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    @media (max-width: 600px) {
-      .shell { width: min(100% - 36px, 1080px); }
-      header { padding: 24px 0; }
-      .header-note { display: none; }
-      main { padding: 72px 0 90px; }
-      h1 { margin-top: 22px; }
-      footer { padding: 21px 0 27px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060d1c">
+  <meta name="description" content="Portfolio of Daood Mughal, Mechanical Engineering student at Western University. Projects in engineering, electronics, software, and entrepreneurship.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daood Mughal — Engineering, Electronics & Entrepreneurship">
+  <meta property="og:description" content="I build useful things across engineering, hardware, software, and business.">
+  <title>Daood Mughal — Engineering & Technology</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="shell">
-    <div class="brand">Daood Mughal</div>
-    <div class="header-note">Personal portfolio / 2026</div>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Daood Mughal — home">
+        <span class="brand-mark">DM<span class="brand-dot">.</span></span>
+        <span class="brand-name">DAOOD <span>/</span> MUGHAL</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="nav" aria-label="Main navigation">
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
 
-  <main class="shell">
-    <div class="content">
-      <div class="eyebrow">Website in progress</div>
-      <h1>A little more<br><span>to come.</span></h1>
-      <p class="intro">
-        I'm Daood, a Mechanical Engineering student at Western University.
-        I'm putting together a space to share projects involving electronics,
-        software, and design. The full website will be here soon.
-      </p>
-      <div class="details">
-        <a class="social" href="https://www.linkedin.com/in/daoodmughal" target="_blank" rel="noopener noreferrer">
-          Connect on LinkedIn ↗
-        </a>
-        <span class="detail-note">Thanks for stopping by.</span>
+  <main id="main">
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="signal-dot" aria-hidden="true"></span> Mechanical engineering student · Builder · Founder</div>
+          <h1 id="hero-title">Building things that work <em>in the real world.</em></h1>
+          <p class="hero-lead">Hi, I'm Daood, a Mechanical Engineering student at Western University. Outside of school, I enjoy working on projects involving electronics, software, and design, as well as running a small technology business.</p>
+          <div class="hero-actions">
+            <a href="#work" class="button button-primary">Explore my projects <span aria-hidden="true">↗</span></a>
+            <a href="#about" class="button button-secondary">More about me <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-footer"><span class="line-marker" aria-hidden="true"></span> Ontario, Canada <span class="hero-footer-sep">·</span> Western University</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="expertise-band" aria-label="Focus areas">
+      <div class="container expertise-inner">
+        <span>MECHANICAL DESIGN</span><span aria-hidden="true">✳</span>
+        <span>ELECTRONICS</span><span aria-hidden="true">✳</span>
+        <span>WEB DEVELOPMENT</span><span aria-hidden="true">✳</span>
+        <span>ENTREPRENEURSHIP</span>
       </div>
     </div>
+
+    <section class="section work-section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-label">01 / SELECTED WORK</p><h2 id="work-title">Projects with a <span>purpose.</span></h2></div>
+          <p class="section-intro">From deployed systems to engineering prototypes and small businesses. Open a project to see the process, decisions, challenges, and results.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-feature">
+            <div class="project-art kiosk-art" aria-hidden="true">
+              <div class="kiosk-device"><div class="kiosk-camera"></div><div class="kiosk-logo">DBIC / DONATE</div><div class="kiosk-small">Make a difference today</div><div class="kiosk-amounts"><span>$10</span><span>$20</span><span>$50</span></div><div class="kiosk-cta">CONTINUE →</div></div>
+              <div class="terminal-device"><div class="terminal-screen">READY TO TAP<span>◉</span></div><div class="terminal-keypad">● ● ●<br>● ● ●</div></div>
+              <span class="art-index">01 / LIVE SYSTEM</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-status"><i></i> Deployed</span><span>Community technology</span></div>
+              <h3>Self-serve donation kiosk</h3>
+              <p>Designed and deployed an iPad-based donation experience that connects to a physical Square Terminal. Donors choose an amount, tap their card, and the system automatically resets for the next person.</p>
+              <div class="tech-tags"><span>HTML / CSS / JS</span><span>Node.js</span><span>Express</span><span>Square API</span><span>Railway</span></div>
+              <a class="project-link" href="projects/donation-kiosk.html">Read the full case study <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art laptop-art" aria-hidden="true">
+              <div class="laptop-screen"><div class="laptop-ui-top"><i></i><i></i><i></i></div><div class="diagnostic-lines"><span></span><span></span><span></span><span></span></div><div class="diagnostic-check">✓ TESTED</div></div>
+              <div class="laptop-base"></div>
+              <span class="art-index">02 / BUSINESS</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Founder / Operator</span><span>2024–present</span></div>
+              <h3>DM Tech — laptop refurbishment</h3>
+              <p>Founded and operate a laptop refurbishment business, handling sourcing, hardware diagnosis, repairs, software setup, quality checks, and resale.</p>
+              <div class="tech-tags"><span>Diagnostics</span><span>Hardware repair</span><span>Operations</span></div>
+              <a class="project-link" href="projects/dm-tech.html">Read the full case study <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art nfc-art" aria-hidden="true">
+              <div class="nfc-card"><div class="nfc-brand">NFCONNECT<span>.</span></div><div class="nfc-rings"><i></i><i></i><i></i></div><div class="nfc-bottom">TAP · CONNECT · GROW</div></div>
+              <div class="nfc-wave">)))</div><span class="art-index">04 / STARTUP</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>VP of Technology</span><span>Junior Achievement</span></div>
+              <h3>NFConnect — NFC business cards</h3>
+              <p>Helped develop and sell NFC-powered cards and stands that connect customers to business reviews and online profiles with a tap.</p>
+              <div class="tech-tags"><span>NFC</span><span>3D design</span><span>E-commerce</span><span>Product development</span></div>
+              <a class="project-link" href="projects/nfconnect.html">Read the full case study <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="container experience-grid">
+        <div class="experience-heading"><p class="section-label">02 / EXPERIENCE</p><h2 id="experience-title">Where the work <span>happens.</span></h2><p>I learn best by working on practical problems — whether that's diagnosing a circuit, designing a part, or supporting a customer.</p></div>
+        <div class="timeline">
+          <div class="timeline-item"><div class="timeline-date">2025 — Present</div><div class="timeline-copy"><h3>Mechanical Engineering <span>↗</span></h3><p class="timeline-location">Western University</p><p>Studying mechanical systems, thermodynamics, materials, and design; applying theory through CAD, prototypes, and student engineering projects.</p></div></div>
+          <div class="timeline-item"><div class="timeline-date">2024 — Present</div><div class="timeline-copy"><h3>Founder & Lead Technician <span>↗</span></h3><p class="timeline-location">DM Tech</p><p>Manage the full device-refurbishment process, from sourcing and repair to quality control, sales, and customer support.</p></div></div>
+          <div class="timeline-item"><div class="timeline-date">2023 — Present</div><div class="timeline-copy"><h3>Electronics Repair Technician <span>↗</span></h3><p class="timeline-location">VRCom Help Inc.</p><p>Diagnose and repair phones and electronics, including component-level troubleshooting and microsoldering; support the company's online presence.</p></div></div>
+          <div class="timeline-item"><div class="timeline-date">2023 — 2024</div><div class="timeline-copy"><h3>VP of Technology <span>↗</span></h3><p class="timeline-location">NFConnect · Junior Achievement</p><p>Helped turn NFC product concepts into deliverable products, supporting technology, production, and online sales.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading about-heading"><div><p class="section-label">03 / ABOUT</p><h2 id="about-title">Curious by nature. <span>Practical by choice.</span></h2></div><p class="section-intro">I'm interested in the intersection of engineering, computing, and entrepreneurship — especially when technology solves a problem someone actually has.</p></div>
+        <div class="about-layout">
+          <div class="about-manifesto"><p>Some of my best learning has happened <em>outside a lecture hall</em>: fixing a laptop that wouldn't boot, solving a checkout API error, or rethinking a prototype after a part failed.</p><p>I don't think you have to know everything before starting. You do have to be willing to test, ask questions, figure out what broke, and keep improving.</p><p class="about-end">That's how I approach my work — and what I hope to bring to an engineering team.</p></div>
+          <div class="skill-groups">
+            <div class="skill-group"><h3><span>01</span> Engineering & design</h3><p>SolidWorks, Onshape, CAD, mechanical prototyping, materials, design iteration</p></div>
+            <div class="skill-group"><h3><span>02</span> Electronics & hardware</h3><p>Board-level diagnosis, microsoldering, laptop refurbishment, Arduino, testing</p></div>
+            <div class="skill-group"><h3><span>03</span> Web & software</h3><p>HTML, CSS, JavaScript, Node.js / Express, Java, WordPress, Shopify, GitHub</p></div>
+            <div class="skill-group"><h3><span>04</span> Business & communication</h3><p>Entrepreneurship, procurement, customer support, problem solving, teamwork</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner"><div><p class="section-label">04 / GET IN TOUCH</p><h2 id="contact-title">Have something <em>worth building?</em></h2><p>I'm interested in engineering opportunities, ambitious projects, and thoughtful collaborations. Let's connect.</p><div class="contact-actions">
+        <a class="button button-primary" data-contact="email" hidden>Send me an email <span aria-hidden="true">↗</span></a>
+        <a class="button button-secondary" data-contact="linkedin" target="_blank" rel="noopener noreferrer" hidden>LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="button button-secondary" data-contact="github" target="_blank" rel="noopener noreferrer" hidden>GitHub <span aria-hidden="true">↗</span></a>
+        <a class="button button-secondary" data-contact="resume" target="_blank" rel="noopener noreferrer" hidden>Resume <span aria-hidden="true">↗</span></a>
+      </div><p class="contact-note" id="contact-note">Contact links are being added.</p></div><div class="contact-monogram" aria-hidden="true">DM<span>.</span></div></div>
+    </section>
   </main>
 
-  <footer class="shell">
-    <span>Daood Mughal</span>
-    <span>Engineering · Electronics · Software</span>
-  </footer>
+  <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Daood Mughal. Built with care.</span><a href="#top">Back to top ↑</a></div></footer>
 </body>
 </html>
